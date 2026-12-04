@@ -1,0 +1,24 @@
+{
+ "id": "w095",
+ "repo": "shigeyukishu",
+ "repository": "https://github.com/boku-kai/shigeyukishu",
+ "title": "重之集",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "card": {
+  "file": "card.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:36poets_collection_SHIGEYUKI.JPG",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wikimedia Commons (複製品の写真)"
+ }
+}
